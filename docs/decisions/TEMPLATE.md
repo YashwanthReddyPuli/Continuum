@@ -1,0 +1,12 @@
+# ADR: [decision]
+- Date:
+- Status: Proposed / Accepted / Rejected / Superseded
+- Owner / Linear ID / PR:
+- Context and decision criteria:
+- Chosen option and why:
+- Alternative A and why not:
+- Alternative B and why not:
+- Consequences / risks / mitigations:
+- Validation evidence or planned test:
+- Revisit trigger / supersedes:
+- Notion mirror status:
