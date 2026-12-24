@@ -1,0 +1,11 @@
+# Handoff template
+- Linear ID / phase / human owner / agent:
+- Branch / PR:
+- Completed acceptance criteria:
+- Files changed and contract version:
+- Exact test commands, results, untested cases:
+- Data sources or synthetic fixture labels:
+- ADR and microdecision paths:
+- Known limitations / blockers:
+- Reviewer action:
+- Next dependency (not automatically started):
